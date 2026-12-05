@@ -114,6 +114,9 @@
 }
 
 .experience-container {
+    position: relative;
+    z-index: 1;
+
     .duration-text {
         display: flex;
         justify-content: center;
@@ -158,6 +161,19 @@
                 &.company {
                     font-size: 0.875rem;
                 }
+
+                &.description {
+                    font-size: 0.875rem;
+                    font-weight: 400;
+                    text-transform: none;
+                    opacity: 0.85;
+                }
+            }
+
+            a.website {
+                font-size: 0.85rem;
+                text-decoration: underline;
+                text-underline-offset: 3px;
             }
         }
     }

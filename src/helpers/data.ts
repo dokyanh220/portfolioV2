@@ -20,48 +20,42 @@ export const EXPERIENCES = [
     {
         id: 1,
         title: {
-            vi: ' Sinh Viên Lập Trình',
-            en: 'Programming student',
+            vi: 'Intern Software Engineer',
+            en: 'Intern Software Engineer',
         },
         company: {
-            vi: 'Aptech Computer Education',
-            en: 'Aptech Computer Education',
+            vi: 'Công ty Tecapro',
+            en: 'Tecapro',
         },
         duration: {
-            vi: 'Tháng 3/2025 - Hiện tại',
-            en: 'March 2025 - Present',
+            vi: '10/2026 - Hiện tại',
+            en: '10/2026 - Present',
         },
+        description: {
+            vi: 'Tiếp cận Computer Vision, tham gia các dự án CNN và RNN',
+            en: 'Worked with Computer Vision, participated in CNN and RNN projects',
+        },
+        website: 'https://tecapro.com.vn',
     },
     {
         id: 2,
         title: {
-            vi: 'Lập Trình Viên',
-            en: 'Fullstack Developer',
-        },
-
-        company: {
-            vi: 'Công ty F (freelancer)',
-            en: 'F (freelancer)',
-        },
-        duration: {
-            vi: 'Tháng 6/2022 - Tháng 1/2024',
-            en: 'Jun 2022 - Jan 2024',
-        },
-    },
-    {
-        id: 3,
-        title: {
-            vi: 'Dự án tự làm',
-            en: 'Self Employed',
+            vi: 'Intern Web Dev',
+            en: 'Intern Web Developer',
         },
         company: {
-            vi: 'Học kiến thức mới mỗi ngày',
-            en: 'Code and build something in everyday.',
+            vi: 'Công ty Tigoweb',
+            en: 'Tigoweb',
         },
         duration: {
-            vi: 'Tháng 6/2023 - Hiện tại',
-            en: 'April 2023 - Present',
+            vi: '11/2025 - 03/2026',
+            en: '11/2025 - 03/2026',
         },
+        description: {
+            vi: 'Xây dựng web PHP và WordPress, viết plugin WordPress',
+            en: 'Built PHP and WordPress websites, developed WordPress plugins',
+        },
+        website: 'https://tigoweb.com',
     },
 ];
 

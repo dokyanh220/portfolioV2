@@ -43,6 +43,7 @@ const Experience = () => {
                                             position: 'absolute',
                                             bottom: 0,
                                             opacity: 0.8,
+                                            pointerEvents: 'none',
                                         }}
                                         src={blurImg}
                                         alt="Hero"
@@ -79,6 +80,24 @@ const Experience = () => {
                                                     ]
                                                 }
                                             </p>
+                                            <p className="description">
+                                                {
+                                                    experience.description[
+                                                        currentLanguage
+                                                    ]
+                                                }
+                                            </p>
+                                            <a
+                                                href={experience.website}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="website highlight"
+                                            >
+                                                {experience.website.replace(
+                                                    /^https?:\/\//,
+                                                    ''
+                                                )}
+                                            </a>
                                         </div>
                                     </div>
                                 </div>
